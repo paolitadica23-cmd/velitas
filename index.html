@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Día de las Velitas ✨</title>
+<meta name="description" content="Esta noche enciendo una velita por las personas que hacen mi vida más bonita. Feliz Día de las Velitas.">
+<meta property="og:title" content="✨ Feliz Día de las Velitas ✨">
+<meta property="og:description" content="Una velita encendida por ti y por todo lo bueno que viene.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --night:#0b0a1a; --night2:#1a1433; --gold:#f6c661; --warm:#ffb347; --text:#f5ead6; --soft:#cbbfa8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    min-height:100vh; color:var(--text);
+    font-family:'Cormorant Garamond',Georgia,serif;
+    background:radial-gradient(ellipse at 50% 110%, #3a2440 0%, var(--night2) 40%, var(--night) 100%);
+    overflow-x:hidden;
+  }
+  /* estrellas */
+  .stars{position:fixed;inset:0;pointer-events:none;z-index:0}
+  .star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.6;animation:twinkle 3s infinite ease-in-out}
+  @keyframes twinkle{0%,100%{opacity:.15}50%{opacity:.9}}
+
+  main{position:relative;z-index:1;max-width:680px;margin:0 auto;padding:56px 24px 40px;text-align:center}
+  h1{
+    font-family:'Great Vibes',cursive;font-weight:400;
+    font-size:clamp(2.6rem,9vw,4.4rem);color:var(--gold);
+    text-shadow:0 0 18px rgba(246,198,97,.55),0 0 40px rgba(255,179,71,.3);
+    margin-bottom:6px;
+  }
+  .sub{letter-spacing:.25em;text-transform:uppercase;font-size:.8rem;color:var(--soft);margin-bottom:36px}
+
+  /* Virgen */
+  .virgen{position:relative;width:min(300px,78vw);margin:0 auto 26px;animation:aparece 1.6s ease-out}
+  .virgen .halo{position:absolute;inset:-36px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,215,130,.45) 0%,rgba(255,190,90,.15) 45%,rgba(255,190,90,0) 70%);
+    animation:glow 4s infinite ease-in-out;z-index:-1}
+  .virgen img{display:block;width:100%;aspect-ratio:2/2.95;object-fit:cover;
+    border-radius:150px 150px 12px 12px;border:3px solid var(--gold);
+    box-shadow:0 0 0 6px rgba(246,198,97,.15),0 0 45px rgba(246,198,97,.45),0 20px 50px rgba(0,0,0,.5)}
+  .virgen figcaption{margin-top:12px;font-size:.85rem;font-style:italic;color:var(--soft);letter-spacing:.05em}
+  .virgen.sin-imagen{display:none}
+  @keyframes aparece{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+  .oracion{margin:0 auto 44px;max-width:560px}
+  .oracion p{font-style:italic;font-size:clamp(1.1rem,3.6vw,1.3rem);line-height:1.7;color:#f3dfb4;margin-bottom:.9em}
+  .oracion p:first-child{font-family:'Great Vibes',cursive;font-style:normal;font-size:clamp(1.7rem,6vw,2.2rem);color:var(--gold);line-height:1.3}
+  @media (max-width:520px){.oracion br{display:none}}
+
+  /* velas */
+  .candles{display:flex;justify-content:center;align-items:flex-end;gap:clamp(14px,4vw,30px);height:170px;margin-bottom:40px}
+  .candle{position:relative;width:26px;border-radius:4px 4px 2px 2px;
+    background:linear-gradient(90deg,#efe6d2 0%,#fffaf0 45%,#d9ccb0 100%);
+    box-shadow:0 0 30px rgba(255,179,71,.25)}
+  .candle.c1{height:70px}.candle.c2{height:105px}.candle.c3{height:130px;width:30px}.candle.c4{height:95px}.candle.c5{height:60px}
+  .candle::before{content:"";position:absolute;top:-8px;left:50%;width:2px;height:9px;background:#3a2a1a;transform:translateX(-50%)}
+  .flame{position:absolute;top:-40px;left:50%;width:16px;height:34px;transform:translateX(-50%);
+    border-radius:50% 50% 50% 50%/60% 60% 40% 40%;
+    background:radial-gradient(ellipse at 50% 75%,#fff 0%,#ffe9a8 25%,var(--warm) 55%,rgba(255,120,30,0) 75%);
+    filter:blur(.4px);transform-origin:50% 100%;animation:flicker 1.6s infinite ease-in-out}
+  .flame::after{content:"";position:absolute;left:50%;top:50%;width:90px;height:90px;transform:translate(-50%,-50%);
+    border-radius:50%;background:radial-gradient(circle,rgba(255,200,100,.35) 0%,rgba(255,200,100,0) 70%);animation:glow 1.6s infinite ease-in-out}
+  .candle:nth-child(2) .flame{animation-delay:.3s}.candle:nth-child(3) .flame{animation-delay:.7s}
+  .candle:nth-child(4) .flame{animation-delay:.2s}.candle:nth-child(5) .flame{animation-delay:.5s}
+  @keyframes flicker{
+    0%,100%{transform:translateX(-50%) scale(1,1) rotate(-1deg)}
+    25%{transform:translateX(-50%) scale(.95,1.06) rotate(2deg)}
+    50%{transform:translateX(-50%) scale(1.04,.96) rotate(-2deg)}
+    75%{transform:translateX(-50%) scale(.97,1.04) rotate(1deg)}}
+  @keyframes glow{0%,100%{opacity:.8}50%{opacity:1}}
+
+  /* mensaje */
+  .card{
+    background:rgba(255,255,255,.04);border:1px solid rgba(246,198,97,.25);border-radius:18px;
+    padding:clamp(24px,5vw,44px);backdrop-filter:blur(4px);
+    box-shadow:0 10px 60px rgba(0,0,0,.4),inset 0 0 40px rgba(246,198,97,.05);
+  }
+  .card p{font-size:clamp(1.12rem,3.6vw,1.32rem);line-height:1.7;margin-bottom:1.1em;
+    opacity:0;transform:translateY(12px);animation:rise 1.2s forwards}
+  .card p.lead{font-style:italic;font-size:clamp(1.3rem,4.4vw,1.6rem);color:var(--gold)}
+  .card p:nth-child(1){animation-delay:.4s}.card p:nth-child(2){animation-delay:1.2s}
+  .card p:nth-child(3){animation-delay:2s}.card p:nth-child(4){animation-delay:2.8s}
+  .card p:nth-child(5){animation-delay:3.6s}.card p:nth-child(6){animation-delay:4.4s}
+  @keyframes rise{to{opacity:1;transform:none}}
+  .firma{font-family:'Great Vibes',cursive;font-size:2rem;color:var(--gold);margin-top:8px;margin-bottom:0!important}
+
+  /* interacción */
+  .light-btn{
+    margin:36px auto 10px;display:inline-block;cursor:pointer;
+    font-family:inherit;font-size:1.1rem;color:var(--night);font-weight:600;
+    background:linear-gradient(135deg,var(--gold),var(--warm));border:none;border-radius:999px;
+    padding:14px 30px;box-shadow:0 0 25px rgba(246,198,97,.45);transition:transform .2s}
+  .light-btn:hover{transform:scale(1.05)}
+  .counter{color:var(--soft);font-size:1rem;min-height:1.4em}
+  #mini{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:16px}
+  .mini{width:10px;height:26px;border-radius:2px;background:#f4ecda;position:relative;animation:pop .5s ease-out}
+  .mini::before{content:"";position:absolute;top:-14px;left:50%;width:8px;height:13px;transform:translateX(-50%);
+    border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:radial-gradient(ellipse at 50% 75%,#fff 0%,var(--warm) 60%,transparent 80%);
+    animation:flicker 1.4s infinite}
+  @keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+  footer{margin-top:40px;font-size:.85rem;color:var(--soft);opacity:.7}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.card p{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="stars" id="stars"></div>
+
+<main>
+  <h1>Feliz Día de las Velitas</h1>
+  <div class="sub">Noche de la Inmaculada Concepción · Colombia</div>
+
+  <figure class="virgen">
+    <div class="halo"></div>
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Murillo_immaculate_conception.jpg?width=700"
+         alt="La Inmaculada Concepción, pintura de Bartolomé Esteban Murillo"
+         onerror="this.closest('figure').classList.add('sin-imagen')">
+    <figcaption>La Inmaculada Concepción · B. E. Murillo</figcaption>
+  </figure>
+
+  <section class="oracion">
+    <p>Madre Inmaculada,<br>esta noche encendemos nuestras velitas en tu honor.</p>
+    <p>Que tu luz guíe nuestros pasos, que tu manto cubra nuestros hogares<br>y que tu ternura nos acompañe en esta Navidad.</p>
+    <p>Pon tu mano sobre cada familia, sobre los que están cerca y los que están lejos,<br>y llena de paz el corazón de todos los que hoy leen estas palabras.</p>
+  </section>
+
+  <div class="candles" aria-hidden="true">
+    <div class="candle c1"><div class="flame"></div></div>
+    <div class="candle c2"><div class="flame"></div></div>
+    <div class="candle c3"><div class="flame"></div></div>
+    <div class="candle c4"><div class="flame"></div></div>
+    <div class="candle c5"><div class="flame"></div></div>
+  </div>
+
+  <section class="card">
+    <p class="lead">Esta noche, mientras Colombia se llena de luz, enciendo una velita para dar gracias por las personas que hacen mi vida más bonita, y tú eres una de ellas.</p>
+    <p>Gracias por las risas compartidas, por las palabras que llegaron justo cuando hacían falta y por hacer más liviano el camino.</p>
+    <p>Que esa pequeña llama ilumine tu casa y tu corazón. Que aleje las sombras de lo que fue difícil este año y le abra paso a todo lo bueno que viene. Que en tu mesa nunca falte el pan, en tu hogar nunca falte el abrazo y en tu alma nunca se apague la esperanza.</p>
+    <p>Una velita sola alumbra poquito, pero muchas juntas iluminan una calle entera. Así somos nosotros: más fuertes, más cálidos y más luz cuando estamos cerca.</p>
+    <p>Que esta Navidad que hoy comienza te encuentre en paz, cerca de quienes amas y con la certeza de que lo mejor todavía está por llegar.</p>
+    <p class="firma">Con todo mi cariño, Angie 🕯️</p>
+  </section>
+
+  <button class="light-btn" id="light">🕯️ Enciende una velita por un deseo</button>
+  <div class="counter" id="counter"></div>
+  <div id="mini"></div>
+
+  <footer>Hecho con luz y cariño · Navidad 2026</footer>
+</main>
+
+<script>
+  // estrellas
+  const s = document.getElementById('stars');
+  for (let i = 0; i < 90; i++) {
+    const d = document.createElement('div');
+    d.className = 'star';
+    d.style.left = Math.random() * 100 + '%';
+    d.style.top = Math.random() * 70 + '%';
+    d.style.animationDelay = (Math.random() * 3) + 's';
+    s.appendChild(d);
+  }
+  // velitas de deseos
+  const deseos = [
+    'Por la salud de los que amas ✨','Por un año lleno de abrazos 🤍','Por caminos iluminados 🌟',
+    'Por la paz en tu hogar 🕊️','Por sueños que se cumplen 💫','Por la familia y los amigos 🎄',
+    'Por nuevos comienzos 🌅','Por la esperanza que nunca se apaga 🕯️'
+  ];
+  let n = 0;
+  document.getElementById('light').addEventListener('click', () => {
+    if (n >= 24) return;
+    const m = document.createElement('div');
+    m.className = 'mini';
+    document.getElementById('mini').appendChild(m);
+    document.getElementById('counter').textContent = deseos[n % deseos.length];
+    n++;
+  });
+</script>
+</body>
+</html>
